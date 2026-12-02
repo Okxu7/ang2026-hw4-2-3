@@ -1,0 +1,13 @@
+<h3>Activity Feed</h3>
+<ul>
+  @for (item of activities; track item.title) {
+  <li>
+    <strong>{{ item.title }}</strong>
+    <!-- завдання 2,без пайпыв -->
+    <!-- <span class="time">({{ item.date }})</span> -->
+     
+     <!--заыдання3, з пайпами -->
+<span class="time">({{ item.date | timeAgo }})</span>
+  </li>
+  }
+</ul>

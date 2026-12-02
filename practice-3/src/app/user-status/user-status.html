@@ -1,0 +1,12 @@
+<!-- <div [style.color]="isOnline() ? 'green' : 'gray'">
+  {{ isOnline() ? 'Online' : 'Offline' }}
+</div>
+<p>{{ message() }}</p> -->
+
+
+<div class="status-container" [style.color]="textColor()">
+  <h2>
+    Статус: {{ isOnline() ? 'Онлайн' : 'Офлайн' }}
+  </h2>
+  <p class="status-message">{{ statusMessage() }}</p>
+</div>
